@@ -6,7 +6,6 @@ _Building Stones Walks_ is an app that maps out specific routes for users to wal
 
 
 # System Requirements
-***
 
 ### Purpose 
 The goal of this project is to provide an application for Dúchas na Gaillimhe - Galway Civic Trust that maps out building locations and details within Galway City and provides users with routes to walk to view these landmarks.
